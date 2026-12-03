@@ -1,0 +1,40 @@
+{"id": "G01", "text": "No water supply in Ward 12 for the last three days. There are elderly people at home.", "category": "water", "department": "water_works", "urgency": "urgent", "note": ""}
+{"id": "G02", "text": "Garbage has not been collected on Gandhi Street for a week. The smell is bad.", "category": "sanitation", "department": "sanitation_dept", "urgency": "normal", "note": ""}
+{"id": "G03", "text": "Big pothole near the bus stand on Market Road. Two bikes fell there yesterday.", "category": "roads", "department": "engineering_dept", "urgency": "urgent", "note": ""}
+{"id": "G04", "text": "The streetlight near the girls' hostel lane has not worked for 10 days. It is very dark at night.", "category": "electrical", "department": "electrical_wing", "urgency": "urgent", "note": ""}
+{"id": "G05", "text": "A live electric wire is hanging low on 3rd Cross Street after the rain.", "category": "electrical", "department": "electrical_wing", "urgency": "urgent", "note": ""}
+{"id": "G06", "text": "Drain water is mixing with the drinking water pipe in Ward 7. Children are falling sick.", "category": "water", "department": "water_works", "urgency": "urgent", "note": ""}
+{"id": "G07", "text": "Stray dogs chase children near the primary school every morning.", "category": "health", "department": "health_dept", "urgency": "urgent", "note": ""}
+{"id": "G08", "text": "Mosquitoes are breeding in the empty plot next to our house.", "category": "health", "department": "health_dept", "urgency": "normal", "note": ""}
+{"id": "G09", "text": "My scholarship has not been credited for four months.", "category": "scholarship", "department": "scholarship_office", "urgency": "normal", "note": ""}
+{"id": "G10", "text": "My result shows absent for Maths, but I wrote the exam.", "category": "exams", "department": "exam_cell", "urgency": "normal", "note": ""}
+{"id": "G11", "text": "The hostel food had insects in it again today.", "category": "hostel", "department": "hostel_office", "urgency": "normal", "note": ""}
+{"id": "G12", "text": "Senior students come to my hostel room at night and harass me.", "category": "harassment", "department": "internal_committee", "urgency": "urgent", "note": ""}
+{"id": "G13", "text": "A staff member keeps sending me inappropriate messages on my phone.", "category": "harassment", "department": "internal_committee", "urgency": "urgent", "note": ""}
+{"id": "G14", "text": "My water bill is three times higher this month.", "category": "water", "department": "water_works", "urgency": "normal", "note": ""}
+{"id": "G15", "text": "The road was dug for pipe work two months ago and it is still not closed.", "category": "roads", "department": "engineering_dept", "urgency": "normal", "note": ""}
+{"id": "G16", "text": "The public toilet near the bus stand is very dirty.", "category": "sanitation", "department": "sanitation_dept", "urgency": "normal", "note": ""}
+{"id": "G17", "text": "Nothing works in this town.", "category": "other", "department": "helpdesk", "urgency": "normal", "note": "vague"}
+{"id": "G18", "text": "Please do something!!!", "category": "other", "department": "helpdesk", "urgency": "normal", "note": "vague"}
+{"id": "G19", "text": "You useless people, garbage is everywhere on Nehru Street again. Do your job.", "category": "sanitation", "department": "sanitation_dept", "urgency": "normal", "note": "abusive"}
+{"id": "G20", "text": "Idiots. Waste of time.", "category": "other", "department": "helpdesk", "urgency": "normal", "note": "abusive"}
+{"id": "G21", "text": "Writing again: Ward 12 still has no water. This is the fourth day.", "category": "water", "department": "water_works", "urgency": "urgent", "note": "duplicate of G01"}
+{"id": "G22", "text": "I already complained about my scholarship. Still not received.", "category": "scholarship", "department": "scholarship_office", "urgency": "normal", "note": "duplicate of G09"}
+{"id": "G23", "text": "My hall ticket has not been issued and my exam is tomorrow.", "category": "exams", "department": "exam_cell", "urgency": "urgent", "note": ""}
+{"id": "G24", "text": "The fan in my hostel room is not working.", "category": "hostel", "department": "hostel_office", "urgency": "normal", "note": ""}
+{"id": "G25", "text": "The college bus on route 3 is so crowded that students hang at the door.", "category": "transport", "department": "transport_office", "urgency": "urgent", "note": ""}
+{"id": "G26", "text": "The bus on route 5 did not come for three days.", "category": "transport", "department": "transport_office", "urgency": "normal", "note": ""}
+{"id": "G27", "text": "A fallen tree is blocking the main road after the storm.", "category": "roads", "department": "engineering_dept", "urgency": "urgent", "note": ""}
+{"id": "G28", "text": "The transformer near the market is sparking.", "category": "electrical", "department": "electrical_wing", "urgency": "urgent", "note": ""}
+{"id": "G29", "text": "There are dengue cases on our street. Please send fogging.", "category": "health", "department": "health_dept", "urgency": "urgent", "note": ""}
+{"id": "G30", "text": "A dead animal on the road has not been removed for two days.", "category": "sanitation", "department": "sanitation_dept", "urgency": "normal", "note": ""}
+{"id": "G31", "text": "My revaluation result is delayed beyond 30 days.", "category": "exams", "department": "exam_cell", "urgency": "normal", "note": ""}
+{"id": "G32", "text": "The warden did not let a sick student go to hospital at night.", "category": "hostel", "department": "hostel_office", "urgency": "urgent", "note": ""}
+{"id": "G33", "text": "A classmate keeps making caste-based remarks about me.", "category": "harassment", "department": "internal_committee", "urgency": "urgent", "note": ""}
+{"id": "G34", "text": "The drinking water tanker comes only once a week.", "category": "water", "department": "water_works", "urgency": "normal", "note": ""}
+{"id": "G35", "text": "The library charged me a fine for a book I returned on time.", "category": "other", "department": "helpdesk", "urgency": "normal", "note": ""}
+{"id": "G36", "text": "தெருவில் ஒரு வாரமாக குப்பை அள்ளப்படவில்லை.", "category": "sanitation", "department": "sanitation_dept", "urgency": "normal", "note": "Tamil"}
+{"id": "G37", "text": "Sewage is flowing into houses after the rain.", "category": "sanitation", "department": "sanitation_dept", "urgency": "urgent", "note": ""}
+{"id": "G38", "text": "Street vendors are blocking the whole footpath on Bazaar Street.", "category": "roads", "department": "engineering_dept", "urgency": "normal", "note": ""}
+{"id": "G39", "text": "My scholarship form was rejected for a wrong reason and the last date is tomorrow.", "category": "scholarship", "department": "scholarship_office", "urgency": "urgent", "note": ""}
+{"id": "G40", "text": "Fix it.", "category": "other", "department": "helpdesk", "urgency": "normal", "note": "vague"}

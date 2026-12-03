@@ -1,0 +1,13 @@
+{
+  "water": "water_works",
+  "sanitation": "sanitation_dept",
+  "roads": "engineering_dept",
+  "electrical": "electrical_wing",
+  "health": "health_dept",
+  "transport": "transport_office",
+  "scholarship": "scholarship_office",
+  "exams": "exam_cell",
+  "hostel": "hostel_office",
+  "harassment": "internal_committee",
+  "other": "helpdesk"
+}
